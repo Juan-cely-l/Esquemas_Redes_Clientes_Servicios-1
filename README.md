@@ -13,7 +13,7 @@ Un proyecto educativo para comprender los fundamentos de conexiones de red en Ja
 - [Requisitos Previos](#requisitos-previos)
 - [Compilación y Ejecución](#compilación-y-ejecución)
 - [Notas Técnicas](#notas-técnicas)
-- [Licencia](#licencia)
+
 
 ## Descripción General
 
