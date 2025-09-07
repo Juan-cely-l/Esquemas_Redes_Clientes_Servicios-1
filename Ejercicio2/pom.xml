@@ -14,13 +14,11 @@
 	<packaging>jar</packaging>
 
 	<dependencies>
-	<!-- Dependencia principal de Spring Boot -->
 	<dependency>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter</artifactId>
 	</dependency>
 
-	<!-- Dependencia para pruebas con Spring Boot (JUnit 5 incluido) -->
 	<dependency>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-test</artifactId>
